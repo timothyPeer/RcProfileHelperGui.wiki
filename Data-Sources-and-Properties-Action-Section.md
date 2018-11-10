@@ -17,7 +17,7 @@ This tab section contains pages of which contain information / properties about 
 * **Profile Enabled** - is this profile enabled.
 * **AutoCommit Enabled** - Should an autocommit be performed after every insert. This should be deprecated as commit throttle of 0 should enable auto commit - I suppose this is a to-do opportunity.
 * **Max Execution Threads** - The number of simultaneous threads to launch when processing a profile's list of tables. The Replication operation is performed as a multithreaded operation via a QThreadPool.
-* `**Log File Name**` - The name of the log file that is updated for this replication profile operation. 
+* **Log File Name** - The name of the log file that is updated for this replication profile operation. 
 
 
  
