@@ -8,6 +8,6 @@ For eNVy Warehouse Suite table formats - each table contains a composite - "desc
 
 * **PLANT_CODE** - this field is a numeric field and is a user-configured unique numeric indicator for the database source.  Some OpenVMS applications configure multiple database environments - a plant code - for a given database schema. Database environments are differentiated on the OpenVMS system by the disk/directory directory specification in which they are stored. For MANMAN/OpenVMS eNVy SQL Warehouse Suite clients, the plant code is a numeric identifier for a database environment.  This field is useful if the multiple SQL databases are converted to an eNVy SQL environment and user applications would need to access a record across all schema SQL environments. 
 
-*** `NVTIMESTAMP `** - Is a quadword timestamp in OpenVMS Rdb.  This timestamp records the precise system time when the record was inserted into the Rdb table. 
+*** NVTIMESTAMP ** - Is a quadword timestamp in OpenVMS Rdb.  This timestamp records the precise system time when the record was inserted into the Rdb table. 
 
-* `**AREA/PAGE/LINE**` This is the composite-internal database key for the row. The internal Codasyl DBMS key takes the form 1:2:3 where 1 is the storage area, 2 is the database page in the storage area and 3 is the line on the page, in the storage area. 
+* **AREA/PAGE/LINE** This is the composite-internal database key for the row. The internal Codasyl DBMS key takes the form 1:2:3 where 1 is the storage area, 2 is the database page in the storage area and 3 is the line on the page, in the storage area. 
