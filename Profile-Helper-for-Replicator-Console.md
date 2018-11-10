@@ -1,6 +1,6 @@
 Welcome to the RcProfileHelperGui wiki!
 
-The Profile Helper for Replicator Console is a simple QT Dialog on which the following operations are performed.  
+The Profile Generator for Replicator Console is a simple QT Dialog on which the following operations are performed.  
 
 Give a replication operation a ProfileName.
 Edit a Profile.
