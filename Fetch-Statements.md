@@ -2,7 +2,7 @@ The SQL Fetch statement generates a SQL statement which matches column-by-column
 
 An example fetch statement:
 
-`_select DB_ID,NVTIMESTAMP,AREA,PAGE,LINE,PC_PRTNO,PC_PRTNBFLG,PC_PRTCSTFRM,PC_PRTMSDS,PC_PRT_LASTUPD,PC_PRTACTSTAT,PC_PRTACTDATE  from PC_PRTREC_`
+`_select DB_ID,NVTIMESTAMP,AREA,PAGE,LINE,PC_PRTNO,PC_PRTNBFLG,PC_PRTCSTFRM,PC_PRTMSDS,PC_PRT_LASTUPD,PC_PRTACTSTAT,PC_PRTACTDATE  from PC_PRTREC`
 
 For eNVy Warehouse Suite table formats - each table contains a composite - "descriptor" for each row in the table. 
 
