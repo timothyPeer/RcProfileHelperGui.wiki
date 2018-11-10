@@ -1,4 +1,4 @@
-The SQL Fetch statement generates a SQL statement which matches column-by-column the source table. 
+The SQL Fetch statement generates a SQL statement which matches column-by-column the source table. CRUF is a short-cut acronym for Create/Update/Fetch.
 
 An example fetch statement:
 
