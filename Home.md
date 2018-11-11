@@ -11,3 +11,8 @@ The tool is dependent on the following technologies and libraries:
 * NVLibQ - An eNVy Systems Class library for ODBC  3.0
 * Qt Framework.  This application was written on QT 5.4 and recently compiled on 5.11.
 * Visual Studio 2015.  This application was written on Visual Studio 2012 and recently compiled on 5.11.
+
+The development time to implement subsequent schemas requires just a few minutes to run the app, generate the source and, compile link in SQL Server.  The classes are loaded into the NVLibQ library as an external source.
+
+The Replication tool utilizes ODBC Column-wise "static" binding to the associated Rdb schema template. 
+As such, data replication performance is actually quite good.
