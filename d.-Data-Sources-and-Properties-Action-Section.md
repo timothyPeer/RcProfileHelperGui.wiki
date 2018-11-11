@@ -12,7 +12,7 @@ This tab section contains pages of which contain information / properties about 
 * **Description:** -  The user-descriptive information about the profile. 
 * **Network Packet Size:** :  The size of the Network Packet to be configured by the ODBC HBC connection handle.  The network packet size could significantly improve performance of data transfers. 
 * **Commit Throttle: ** : The throttle performs a commit every countof rows inserted.  The default value is 1000.
-* **Drop Target** : The DDL operation which should be performed prior to every insert.  Supported operations are (drop, truncate and delete from).
+* **Drop Target** : The DML operation which should be performed prior to every insert.  Supported operations are (drop, truncate and delete from).
 * **Logging Level** : The default logging level to be used.  Support for Info/debug/trace/warn - critical messages are always logged.
 * **Profile Enabled** - is this profile enabled.
 * **AutoCommit Enabled** - Should an autocommit be performed after every insert. This should be deprecated as commit throttle of 0 should enable auto commit - I suppose this is a to-do opportunity.
